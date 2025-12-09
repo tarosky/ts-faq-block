@@ -1,0 +1,34 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "yoast/faq-block",
+	"version": "0.1.0",
+	"title": "FAQ",
+	"category": "text",
+	"icon": "editor-help",
+	"description": "List your Frequently Asked Questions in an SEO-friendly way. Compatible with Yoast SEO FAQ block.",
+	"keywords": [
+		"FAQ",
+		"Frequently Asked Questions",
+		"Schema",
+		"SEO",
+		"Structured Data"
+	],
+	"textdomain": "ts-faq-block",
+	"attributes": {
+		"questions": {
+			"type": "array",
+			"default": []
+		},
+		"additionalListCssClasses": {
+			"type": "string"
+		}
+	},
+	"supports": {
+		"html": false,
+		"className": true
+	},
+	"editorScript": "file:./index.js",
+	"editorStyle": [ "file:./index.css", "dashicons" ],
+	"style": "file:./style-index.css"
+}

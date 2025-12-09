@@ -1,0 +1,29 @@
+{
+	"name": "ts-faq-block",
+	"version": "0.1.0",
+	"description": "A simple FAQ block with question and answer",
+	"author": "The WordPress Contributors",
+	"license": "GPL-2.0-or-later",
+	"main": "build/index.js",
+	"scripts": {
+		"start": "wp-env start",
+		"stop": "wp-env stop",
+		"update": "wp-env start --update",
+		"cli": "wp-env run cli wp",
+		"cli:test": "wp-env run tests-cli wp",
+		"build": "wp-scripts build --blocks-manifest",
+		"format": "wp-scripts format",
+		"lint:css": "wp-scripts lint-style",
+		"lint:js": "wp-scripts lint-js",
+		"packages-update": "wp-scripts packages-update",
+		"plugin-zip": "wp-scripts plugin-zip",
+		"watch": "wp-scripts start --blocks-manifest"
+	},
+	"devDependencies": {
+		"@wordpress/env": "^10.36.0",
+		"@wordpress/scripts": "^31.1.0"
+	},
+	"volta": {
+		"node": "24.11.1"
+	}
+}

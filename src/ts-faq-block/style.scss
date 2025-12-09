@@ -1,0 +1,31 @@
+.schema-faq {
+	.schema-faq-section {
+		margin-bottom: 1.5em;
+		padding-bottom: 1.5em;
+		border-bottom: 1px solid #ddd;
+
+		&:last-child {
+			border-bottom: none;
+			margin-bottom: 0;
+			padding-bottom: 0;
+		}
+	}
+
+	.schema-faq-question {
+		display: block;
+		font-weight: 700;
+		margin-bottom: 0.5em;
+		font-size: 1.1em;
+	}
+
+	.schema-faq-answer {
+		margin: 0;
+		line-height: 1.6;
+
+		img {
+			max-width: 100%;
+			height: auto;
+			margin-top: 1em;
+		}
+	}
+}
